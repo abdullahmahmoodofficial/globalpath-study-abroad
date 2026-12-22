@@ -1,0 +1,163 @@
+<!doctype html>
+<!--
+  GlobalPath Study Abroad — Website #26 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Search Universities — GlobalPath Study Abroad | #26</title>
+<meta name="description" content="Search universities and study destinations by country and budget at GlobalPath Study Abroad, Lahore — UK, USA, Canada, Australia, Germany, Turkey, Malaysia and China, with typical tuition ranges." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="emergency-strip" style="background:#0b2a4a">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>Admissions open</b> for 2027 intakes — UK, USA, Canada, Australia &amp; more.</span>
+    <span>Call us: <a href="tel:+923009876543">0300 987 6543</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="GlobalPath Study Abroad home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>
+      </span>
+      <span><b>GlobalPath</b><small>STUDY ABROAD</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a>
+      <a href="universities.html" data-page="universities" class="active">Universities</a>
+      <a href="services.html" data-page="services">Services</a>
+      <a href="booking.html" data-page="booking">Booking</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #26</span>
+    <a class="btn btn-primary" href="booking.html">Book Free Counseling</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+<main id="top">
+<div class="page-hero"><div class="wrap"><span class="chip">University Search</span><h1>Find your university, by country &amp; budget</h1><p class="lead">Type a country, a subject or a university name — then filter by budget. Tuition figures are typical estimates to help you plan; exact fees vary by university and programme.</p></div></div>
+
+<section class="block alt">
+  <div class="wrap">
+    <div class="search-bar">
+      <input id="uniSearch" type="search" placeholder="🔍 Search — e.g. UK, engineering, Toronto…" aria-label="Search universities" />
+      <select id="uniCountry" aria-label="Filter by country">
+        <option value="all">All countries</option>
+        <option value="uk">United Kingdom</option>
+        <option value="usa">United States</option>
+        <option value="canada">Canada</option>
+        <option value="australia">Australia</option>
+        <option value="germany">Germany</option>
+        <option value="turkey">Turkey</option>
+        <option value="malaysia">Malaysia</option>
+        <option value="china">China</option>
+      </select>
+      <select id="uniBudget" aria-label="Filter by tuition budget">
+        <option value="all">Any tuition budget</option>
+        <option value="low">Low — under $10,000 / year</option>
+        <option value="mid">Mid — $10,000–$25,000 / year</option>
+        <option value="high">High — $25,000+ / year</option>
+      </select>
+    </div>
+    <p class="filter-note" id="destNote">Showing all 8 destinations — tuition figures are typical estimates; exact fees vary by university.</p>
+
+    <div class="dest-grid" id="destGrid">
+      <article class="dest" data-country="uk" data-budget="mid" data-search="uk united kingdom england london manchester business law health masters">
+        <div class="flag">🇬🇧</div><div class="body"><span class="tag">United Kingdom</span><h3>UK</h3>
+        <p>1-year Masters, 2-year post-study work visa. Example universities: University of Manchester, University of Leeds, Coventry University.</p>
+        <div class="meta"><span>🎓 1-yr Masters</span><span>💼 2-yr work visa</span><span>📅 Sep &amp; Jan intakes</span></div>
+        <div class="tuition">Typical tuition: £12,000–£25,000 / year*</div></div>
+      </article>
+      <article class="dest" data-country="usa" data-budget="high" data-search="usa united states america new york california engineering computer science scholarships">
+        <div class="flag">🇺🇸</div><div class="body"><span class="tag">United States</span><h3>USA</h3>
+        <p>World-leading research universities and generous merit scholarships. Example universities: Arizona State University, University of Texas at Dallas, Northeastern University.</p>
+        <div class="meta"><span>🎓 Scholarships</span><span>💼 OPT work</span><span>📅 Aug &amp; Jan intakes</span></div>
+        <div class="tuition">Typical tuition: $20,000–$45,000 / year*</div></div>
+      </article>
+      <article class="dest" data-country="canada" data-budget="mid" data-search="canada toronto vancouver co-op business it settle pr">
+        <div class="flag">🇨🇦</div><div class="body"><span class="tag">Canada</span><h3>Canada</h3>
+        <p>Co-op programmes, affordable quality and a clear route to post-study work. Example universities: University of Toronto, University of Alberta, Seneca Polytechnic.</p>
+        <div class="meta"><span>🎓 Co-op options</span><span>💼 PGWP work permit</span><span>📅 Sep &amp; Jan intakes</span></div>
+        <div class="tuition">Typical tuition: CAD 18,000–35,000 / year*</div></div>
+      </article>
+      <article class="dest" data-country="australia" data-budget="high" data-search="australia melbourne sydney engineering nursing health">
+        <div class="flag">🇦🇺</div><div class="body"><span class="tag">Australia</span><h3>Australia</h3>
+        <p>Top-ranked universities with part-time work rights. Example universities: University of Melbourne, UNSW Sydney, Deakin University.</p>
+        <div class="meta"><span>🎓 Group of Eight</span><span>💼 Work while studying</span><span>📅 Feb &amp; Jul intakes</span></div>
+        <div class="tuition">Typical tuition: AUD 25,000–45,000 / year*</div></div>
+      </article>
+      <article class="dest" data-country="germany" data-budget="low" data-search="germany berlin munich engineering free tuition public low cost">
+        <div class="flag">🇩🇪</div><div class="body"><span class="tag">Germany</span><h3>Germany</h3>
+        <p>Public universities with very low or no tuition fees — ideal for engineering and IT. Example universities: TU Munich, RWTH Aachen, University of Stuttgart.</p>
+        <div class="meta"><span>🎓 Low/no tuition</span><span>💼 18-month job visa</span><span>📅 Oct &amp; Apr intakes</span></div>
+        <div class="tuition">Typical tuition: €0–€3,000 / semester (public)*</div></div>
+      </article>
+      <article class="dest" data-country="turkey" data-budget="low" data-search="turkey istanbul ankara affordable medicine business turkiye burslari">
+        <div class="flag">🇹🇷</div><div class="body"><span class="tag">Turkey</span><h3>Turkey</h3>
+        <p>Affordable fees, English-taught programmes and the Türkiye Burslari scholarship. Example universities: Istanbul University, Middle East Technical University, Koç University.</p>
+        <div class="meta"><span>🎓 Scholarships</span><span>💼 Low living cost</span><span>📅 Sep &amp; Feb intakes</span></div>
+        <div class="tuition">Typical tuition: $3,000–$12,000 / year*</div></div>
+      </article>
+      <article class="dest" data-country="malaysia" data-budget="low" data-search="malaysia kuala lumpur affordable business it twinning uk australia">
+        <div class="flag">🇲🇾</div><div class="body"><span class="tag">Malaysia</span><h3>Malaysia</h3>
+        <p>Low costs, UK/Australian twinning degrees and a Muslim-friendly environment. Example universities: University of Malaya, Taylor's University, Monash University Malaysia.</p>
+        <div class="meta"><span>🎓 Twinning degrees</span><span>💼 Low living cost</span><span>📅 Jan, May &amp; Sep intakes</span></div>
+        <div class="tuition">Typical tuition: $4,000–$10,000 / year*</div></div>
+      </article>
+      <article class="dest" data-country="china" data-budget="low" data-search="china beijing shanghai mbbs medicine csc scholarship engineering">
+        <div class="flag">🇨🇳</div><div class="body"><span class="tag">China</span><h3>China</h3>
+        <p>Popular for MBBS and engineering, with CSC scholarships covering tuition and living. Example universities: Peking University, Tsinghua University, Zhejiang University.</p>
+        <div class="meta"><span>🎓 CSC scholarships</span><span>💼 MBBS options</span><span>📅 Sep &amp; Mar intakes</span></div>
+        <div class="tuition">Typical tuition: ¥15,000–¥40,000 / year*</div></div>
+      </article>
+    </div>
+
+    <div class="vax-note" style="margin-top:26px">* All tuition figures are typical estimates for planning only — exact fees depend on the university, programme and intake year. University names are examples of popular choices, not a partnership list. Your counselor will confirm current fees for your shortlist. <a href="booking.html"><b>Book a free session →</b></a></div>
+
+    <div class="vax-banner" style="margin-top:28px">
+      <img src="assets/img/img-05.jpg" alt="Students walking and chatting on a university campus" />
+      <div class="overlay"><div><h3>Not sure which country fits your budget?</h3><p>Book a free counseling session — we will match your grades, budget and goals to the right shortlist.</p></div></div>
+    </div>
+    <a class="btn btn-primary" href="booking.html">Book Free Counseling →</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>GlobalPath Study Abroad</h4>
+        <p>University search, counseling, applications, visa guidance and test prep — helping students from Lahore study around the world.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Call us:</b><br /><a href="tel:+923009876543" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 987 6543</a></p>
+      </div>
+      <div><h4>Services</h4>
+        <a href="services.html">Counseling</a><a href="universities.html">University Search</a><a href="services.html">Applications</a><a href="services.html">Visa Guidance</a><a href="services.html">IELTS / PTE Prep</a>
+      </div>
+      <div><h4>Consultancy</h4>
+        <a href="about.html">Meet Our Counselors</a><a href="about.html">Study Packages</a><a href="booking.html">Book Counseling</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923009876543">0300 987 6543</a><a href="mailto:info@globalpath.pk">info@globalpath.pk</a><a href="contact.html">Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 GlobalPath Study Abroad. All rights reserved.</span>
+      <span>Website #26 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>

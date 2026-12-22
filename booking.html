@@ -1,0 +1,156 @@
+<!doctype html>
+<!--
+  GlobalPath Study Abroad — Website #26 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Book Counseling — GlobalPath Study Abroad | #26</title>
+<meta name="description" content="Book a counseling session in under a minute at GlobalPath Study Abroad, Lahore — pick your destination, service, counselor, date and time, see the cost live, get a booking reference and WhatsApp confirmation." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="emergency-strip" style="background:#0b2a4a">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>Admissions open</b> for 2027 intakes — UK, USA, Canada, Australia &amp; more.</span>
+    <span>Call us: <a href="tel:+923009876543">0300 987 6543</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="GlobalPath Study Abroad home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>
+      </span>
+      <span><b>GlobalPath</b><small>STUDY ABROAD</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a>
+      <a href="universities.html" data-page="universities">Universities</a>
+      <a href="services.html" data-page="services">Services</a>
+      <a href="booking.html" data-page="booking" class="active">Booking</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #26</span>
+    <a class="btn btn-primary" href="booking.html">Book Free Counseling</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+<main id="top">
+<div class="page-hero"><div class="wrap"><span class="chip">Book Counseling</span><h1>Book your session in under a minute</h1><p class="lead">Pick your destination, service and time — you will see the estimated cost instantly, get a booking reference, and we confirm every booking with a call or SMS. First counseling session is free.</p></div></div>
+
+<section class="block alt" id="book">
+  <div class="wrap">
+    <div class="steps" aria-label="How booking works">
+      <div class="step"><b>1</b><span><strong>Pick destination &amp; service</strong><small>UK, USA, Canada and more — with a clear price in rupees.</small></span></div>
+      <div class="step"><b>2</b><span><strong>Choose counselor, date &amp; time</strong><small>See the estimated cost update live as you pick.</small></span></div>
+      <div class="step"><b>3</b><span><strong>Confirm &amp; get your reference</strong><small>We call or SMS to confirm — or tap WhatsApp to send it instantly.</small></span></div>
+    </div>
+    <div class="book-grid">
+      <form class="panel" id="bookForm" novalidate>
+        <h3>Counseling session details</h3>
+        <p class="sub">Fields marked * are required. Your first counseling session is <b>free</b> — bring your transcripts if you have them.</p>
+        <div class="f-grid">
+          <div class="full">
+            <label class="fl">Dream destination *</label>
+            <div class="pet-pick" id="destPick">
+              <button type="button" class="active" data-dest="UK">🇬🇧 UK</button>
+              <button type="button" data-dest="USA">🇺🇸 USA</button>
+              <button type="button" data-dest="Canada">🇨🇦 Canada</button>
+              <button type="button" data-dest="Australia">🇦🇺 Australia</button>
+              <button type="button" data-dest="Germany">🇩🇪 Germany</button>
+              <button type="button" data-dest="Other">🌍 Other</button>
+            </div>
+          </div>
+          <div><label class="fl" for="studentName">Your name *</label><input id="studentName" required placeholder="e.g. Ali Hassan" /></div>
+          <div><label class="fl" for="phone">Mobile number *</label><input id="phone" required inputmode="tel" placeholder="03XX XXXXXXX" /></div>
+          <div><label class="fl" for="level">Study level</label>
+            <select id="level">
+              <option>Bachelors</option><option>Masters</option><option>PhD</option><option>Diploma / Foundation</option><option>Not sure yet</option>
+            </select>
+          </div>
+          <div><label class="fl" for="service">Service *</label>
+            <select id="service">
+              <option value="0" data-label="First Counseling Session (Free)">First Counseling Session — Free</option>
+              <option value="2000" data-label="Counseling Session">Counseling Session — Rs. 2,000</option>
+              <option value="5000" data-label="University Application (per university)">University Application — Rs. 5,000 / university</option>
+              <option value="10000" data-label="Visa Guidance">Visa Guidance — Rs. 10,000</option>
+              <option value="25000" data-label="IELTS / PTE Test Prep Course">IELTS / PTE Test Prep — Rs. 25,000</option>
+              <option value="45000" data-label="Complete Study-Abroad Package">Complete Package — Rs. 45,000</option>
+            </select>
+          </div>
+          <div><label class="fl" for="counselor">Preferred counselor</label>
+            <select id="counselor">
+              <option>First available</option><option>Ayesha Rahman</option><option>Bilal Ahmed</option><option>Sara Malik</option>
+            </select>
+          </div>
+          <div><label class="fl" for="date">Preferred date *</label><input type="date" id="date" required /></div>
+          <div><label class="fl" for="time">Preferred time *</label>
+            <select id="time">
+              <option>9:00 AM</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option>
+              <option>1:00 PM</option><option>3:00 PM</option><option>4:00 PM</option><option selected>5:00 PM</option>
+              <option>6:00 PM</option>
+            </select>
+          </div>
+          <div class="full"><label class="fl" for="notes">Anything we should know? (grades, budget, target intake)</label><textarea id="notes" rows="3" placeholder="e.g. FSc Pre-Engineering, 82%, budget around Rs. 3 million per year, target Sep 2027…"></textarea></div>
+        </div>
+        <button class="btn btn-primary" type="submit" style="margin-top:20px;width:100%;justify-content:center">Confirm Counseling Request →</button>
+        <div class="success" id="successBox" role="status"></div>
+        <p id="waWrap" hidden style="margin-top:14px"><a class="btn btn-primary" id="waLink" href="#" target="_blank" rel="noopener">Send booking on WhatsApp →</a></p>
+      </form>
+
+      <aside class="summary" aria-label="Booking summary">
+        <h3>Your session summary</h3>
+        <div class="sum-row"><span>Destination</span><b id="sumDest">UK — Bachelors</b></div>
+        <div class="sum-row"><span>Service</span><b id="sumService">First Counseling Session (Free)</b></div>
+        <div class="sum-row"><span>Counselor</span><b id="sumCounselor">First available</b></div>
+        <div class="sum-row"><span>Date</span><b id="sumDate">Select a date</b></div>
+        <div class="sum-row"><span>Time</span><b id="sumTime">5:00 PM</b></div>
+        <div class="sum-total"><span>Estimated cost</span><span id="sumTotal">Free</span></div>
+        <p style="font-size:13.5px;color:var(--muted);margin:10px 0 0">Estimate only — final cost is confirmed in writing before we start any paid service. Your first counseling session is always <b>free</b>.</p>
+        <hr style="border:0;border-top:1px dashed color-mix(in srgb, var(--teal) 30%, transparent);margin:18px 0" />
+        <h3 style="font-size:16px">Need help booking?</h3>
+        <p style="font-size:14.5px;margin:6px 0 12px">Call or WhatsApp the office and we'll book it for you.</p>
+        <a class="btn btn-ghost" href="tel:+923009876543" style="width:100%;justify-content:center">☎ 0300 987 6543</a>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>GlobalPath Study Abroad</h4>
+        <p>University search, counseling, applications, visa guidance and test prep — helping students from Lahore study around the world.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Call us:</b><br /><a href="tel:+923009876543" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 987 6543</a></p>
+      </div>
+      <div><h4>Services</h4>
+        <a href="services.html">Counseling</a><a href="universities.html">University Search</a><a href="services.html">Applications</a><a href="services.html">Visa Guidance</a><a href="services.html">IELTS / PTE Prep</a>
+      </div>
+      <div><h4>Consultancy</h4>
+        <a href="about.html">Meet Our Counselors</a><a href="about.html">Study Packages</a><a href="booking.html">Book Counseling</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923009876543">0300 987 6543</a><a href="mailto:info@globalpath.pk">info@globalpath.pk</a><a href="contact.html">Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 GlobalPath Study Abroad. All rights reserved.</span>
+      <span>Website #26 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
